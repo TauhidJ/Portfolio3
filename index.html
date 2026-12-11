@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Tauhid Jafri | .NET Full Stack Developer</title>
+  <meta name="description" content="Tauhid Jafri is a .NET developer from Bhopal building secure, scalable systems with C#, ASP.NET Core, Angular, SQL Server, Docker and Kubernetes." />
+  <meta name="theme-color" content="#0c1330" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="progress"></div>
+  <header class="nav">
+    <a href="#home" class="brand">Tauhid<span>.</span></a>
+    <button class="burger" aria-label="Menu" onclick="document.body.classList.toggle('menu-open')"><span></span><span></span></button>
+    <nav class="links" onclick="document.body.classList.remove('menu-open')">
+      <a href="#home">Home</a><a href="#about">About</a><a href="#experience">Experience</a>
+      <a href="#projects">Projects</a><a href="#repos">GitHub</a><a href="#stack">Stack</a><a href="#contact" class="cta">Let's talk</a>
+    </nav>
+  </header>
+
+  <main>
+    <section id="home" class="hero">
+      <div class="hero-text reveal">
+        <span class="pill"><i></i> Open to new opportunities</span>
+        <h1>Hi, I'm <em>Tauhid Jafri</em></h1>
+        <p class="typing"><span>&gt;</span> <b id="typed"></b><i class="caret"></i></p>
+        <p class="lead">I build secure, scalable software with <b>C#</b>, <b>ASP.NET Core</b>, <b>Angular</b> and <b>SQL Server</b>, from hardware key authentication to HR platforms.</p>
+        <div class="actions">
+          <a class="btn primary" href="#projects">View my work</a>
+          <a class="btn" href="#contact">Get in touch</a>
+          <a class="btn ghost" href="assets/resume.pdf" target="_blank" rel="noopener">Resume ↗</a>
+        </div>
+        <div class="socials">
+          <a class="ico" href="https://github.com/TauhidJ" target="_blank" rel="noopener" aria-label="GitHub"><svg viewBox="0 0 24 24"><path d="M12 .5a12 12 0 0 0-3.8 23.4c.6.1.8-.3.8-.6v-2c-3.3.7-4-1.6-4-1.6-.6-1.4-1.4-1.8-1.4-1.8-1-.7.1-.7.1-.7 1.2.1 1.8 1.2 1.8 1.2 1 1.8 2.8 1.3 3.5 1 .1-.8.4-1.3.7-1.6-2.7-.3-5.5-1.3-5.5-6 0-1.2.5-2.3 1.3-3.1-.2-.4-.6-1.600.1-3.200 0 0 1-.3 3.300 1.200a11.500 11.500 0 0 1 6 0C17.300 4.700 18.300 5 18.300 5c.7 1.600.3 2.800.1 3.200.8.800 1.300 1.900 1.300 3.100 0 4.600-2.800 5.600-5.500 5.900.4.400.8 1.100.8 2.200v3.300c0 .3.2.7.8.6A12 12 0 0 0 12 .5z"/></svg></a>
+          <a class="ico" href="https://www.linkedin.com/in/tauhid-h-761618130" target="_blank" rel="noopener" aria-label="LinkedIn"><svg viewBox="0 0 24 24"><path d="M4.900 3.500a2.400 2.400 0 1 1 0 4.800 2.400 2.400 0 0 1 0-4.800zM3 9.500h3.900V21H3zM9.500 9.500h3.700v1.600c.5-1 1.800-1.900 3.700-1.900 4 0 4.700 2.600 4.700 6V21h-3.900v-5c0-1.200 0-2.800-1.700-2.800s-2 1.300-2 2.700V21H9.500z"/></svg></a>
+          <a class="ico" href="mailto:tauhidjafri21@gmail.com" aria-label="Email"><svg viewBox="0 0 24 24"><path d="M3 5h18a1 1 0 0 1 1 1v12a1 1 0 0 1-1 1H3a1 1 0 0 1-1-1V6a1 1 0 0 1 1-1zm9 7.200L4.500 7v.1L12 13l7.500-5.900V7z"/></svg></a>
+          <span>&#128205; Bhopal, India</span>
+        </div>
+      </div>
+      <div class="hero-photo reveal">
+        <div class="ring"><img src="assets/profile-pic.png" alt="Portrait of Tauhid Jafri" /></div>
+        <div class="chip c1"><u>&lt;/&gt;</u><div><b>4+ yrs</b>Experience</div></div>
+        <div class="chip c2"><u>▣</u><div><b>.NET</b>C# · ASP.NET Core</div></div>
+        <div class="chip c3"><u>⬡</u><div><b>Docker</b>&amp; Kubernetes</div></div>
+      </div>
+      <a href="#about" class="scroll" aria-label="Scroll down"><i></i></a>
+    </section>
+
+    <section id="about">
+      <p class="eyebrow reveal">01 · Who I am</p>
+      <h2>About <em>me</em></h2>
+      <div class="about-grid">
+        <div class="reveal">
+          <p>I'm a full stack .NET developer from Bhopal with <b>4+ years</b> of experience building APIs, microservices and web apps that businesses rely on daily.</p>
+          <p>At <b>Quasar Digital Solution</b> I work on <b>QKey</b>, a hardware security-key based authentication system, covering the backend API, the web portal and the public site. Before that I worked across companies in Bhopal and Indore on CRM, healthcare and waste-management platforms.</p>
+          <p>I like owning a feature end to end, from the database and API to the UI and deployment, and I care about clean, maintainable code.</p>
+          <div class="stats">
+            <div><b>4+</b>Years of experience</div><div><b>6</b>Featured projects</div><div><b>4</b>Companies</div>
+          </div>
+        </div>
+        <pre class="code reveal"><code><span class="k">public class</span> <span class="t">Tauhid</span> : <span class="t">SoftwareEngineer</span>
+{
+    <span class="k">public string</span> Role  =&gt; <span class="s">".NET Full Stack"</span>;
+    <span class="k">public int</span>    Years =&gt; <span class="n">4</span>;
+    <span class="k">public string</span>[] Stack =&gt; {
+        <span class="s">"C#"</span>, <span class="s">"ASP.NET Core"</span>, <span class="s">"Angular"</span>,
+        <span class="s">"SQL Server"</span>, <span class="s">"Docker"</span>, <span class="s">"Kubernetes"</span>
+    };
+    <span class="k">public bool</span>   OpenToWork =&gt; <span class="k">true</span>;
+}</code></pre>
+      </div>
+    </section>
+
+    <section id="experience">
+      <p class="eyebrow reveal">02 · Career</p>
+      <h2>Professional <em>experience</em></h2>
+      <div class="timeline">
+        <article class="job reveal">
+          <div class="meta"><h3>.NET Developer</h3><p>Quasar Digital Solution · Bhopal</p><time>Present</time></div>
+          <ul>
+            <li>Build and maintain <b>QKey</b>, a hardware security-key based authentication system: backend API, web portal and public site.</li>
+            <li>Developed secure auth flows with OTP, real-time pairing via <b>SignalR</b> and push notifications through OneSignal.</li>
+            <li>Integrated <b>AWS S3 and Rekognition</b> for employee photo upload and verification.</li>
+            <li>Containerised services with <b>Docker</b> and deployed on <b>Kubernetes</b>.</li>
+          </ul>
+          <div class="tags"><span>C#</span><span>ASP.NET Core</span><span>Dapper</span><span>SignalR</span><span>AWS</span><span>Docker</span></div>
+        </article>
+        <article class="job reveal">
+          <div class="meta"><h3>Software Engineer</h3><p>Asar Green Kabadi Pvt Ltd · Bhopal</p><time>Jun 2023 — [end date]</time></div>
+          <ul>
+            <li>Developed .NET Core Web APIs and microservices for the Scrapr apps and Deposit Refund Scheme.</li>
+            <li>Built admin and support portals, with SQL Server and RESTful APIs for internal and client apps.</li>
+          </ul>
+          <div class="tags"><span>.NET Core</span><span>Microservices</span><span>SQL Server</span><span>Kubernetes</span></div>
+        </article>
+        <article class="job reveal">
+          <div class="meta"><h3>Dotnet Developer</h3><p>Shreejee Infosolution · Indore</p><time>Feb 2023 — Jun 2023</time></div>
+          <ul>
+            <li>Worked on MVC and Web APIs in C# for the SellXpert CRM, and supported deployment and maintenance.</li>
+          </ul>
+          <div class="tags"><span>C#</span><span>MVC</span><span>Web API</span></div>
+        </article>
+        <article class="job reveal">
+          <div class="meta"><h3>Dotnet Developer</h3><p>MoreYeahs · Indore</p><time>Jan 2022 — Feb 2023</time></div>
+          <ul>
+            <li>Developed APIs for the Digisparsh healthcare platform and improved performance across ASP.NET and Angular.</li>
+          </ul>
+          <div class="tags"><span>ASP.NET</span><span>C#</span><span>Angular</span></div>
+        </article>
+      </div>
+    </section>
+
+    <section id="projects">
+      <p class="eyebrow reveal">03 · Selected work</p>
+      <h2>Featured <em>projects</em></h2>
+      <div class="filters">
+        <button class="on" data-f="all">All</button><button data-f="pro">Professional</button><button data-f="personal">Personal</button>
+      </div>
+      <div class="cards">
+        <article class="card reveal" data-t="pro"><span class="pic">🔑</span><small>Security</small><h3>QKey</h3>
+          <p>Hardware security-key based authentication with OTP, real-time pairing, a client portal and a public pre-order site.</p>
+          <div class="tags"><span>ASP.NET Core</span><span>Dapper</span><span>SignalR</span><span>AWS</span></div></article>
+        <article class="card reveal" data-t="personal"><span class="pic">👥</span><small>HR tech</small><h3>HRMS Portal</h3>
+          <p>A Keka-style HR portal covering attendance, payroll, recruitment, onboarding, shifts and biometric device integration.</p>
+          <div class="tags"><span>ASP.NET Core MVC</span><span>Dapper</span><span>SQL Server</span></div></article>
+        <article class="card reveal" data-t="personal"><span class="pic">🤖</span><small>AI · In progress</small><h3>Agentic AI in .NET</h3>
+          <p>An AI agent built fully in .NET 8 with Claude, answering questions about users and keys and querying the database in plain English.</p>
+          <div class="tags"><span>.NET 8</span><span>Blazor</span><span>Claude API</span></div></article>
+        <article class="card reveal" data-t="pro"><span class="pic">♻️</span><small>Waste tech</small><h3>Scrapr / The Kabadiwala</h3>
+          <p>Web APIs for the Scrapr and Partner apps on .NET Core 6, plus an admin portal for customer support.</p>
+          <div class="tags"><span>.NET Core 6</span><span>Web API</span><span>SQL Server</span></div></article>
+        <article class="card reveal" data-t="pro"><span class="pic">🌱</span><small>Sustainability</small><h3>Deposit Refund Scheme</h3>
+          <p>APIs and support-panel features that make recycling and waste-management refunds more efficient.</p>
+          <div class="tags"><span>.NET Core</span><span>Microservices</span><span>Docker</span></div></article>
+        <article class="card reveal" data-t="pro"><span class="pic">🩺</span><small>CRM · Healthcare</small><h3>SellXpert & Digisparsh</h3>
+          <p>Backend logic for real-estate CRM and medical-loan platforms, integrated with Angular frontends.</p>
+          <div class="tags"><span>C#</span><span>MVC</span><span>Angular</span></div></article>
+      </div>
+      <p class="more"><a href="https://github.com/TauhidJ" target="_blank" rel="noopener">More on GitHub →</a></p>
+    </section>
+
+    <section id="repos">
+      <p class="eyebrow reveal">04 · Open source</p>
+      <h2>Code on <em>GitHub</em></h2>
+      <div class="repos">
+        <a class="repo reveal" href="https://github.com/TauhidJ/GoogleChatViewer" target="_blank" rel="noopener"><span class="lang cs">C#</span><h3>GoogleChatViewer</h3><em>View repo ↗</em></a>
+        <a class="repo reveal" href="https://github.com/TauhidJ/TypingTestApp" target="_blank" rel="noopener"><span class="lang js">JavaScript</span><h3>TypingTestApp</h3><em>View repo ↗</em></a>
+        <a class="repo reveal" href="https://github.com/TauhidJ/ServiceHelper" target="_blank" rel="noopener"><span class="lang cs">C#</span><h3>ServiceHelper</h3><em>View repo ↗</em></a>
+        <a class="repo reveal" href="https://github.com/TauhidJ/Portfolio" target="_blank" rel="noopener"><span class="lang html">HTML</span><h3>Portfolio</h3><em>View repo ↗</em></a>
+        <a class="repo reveal" href="https://github.com/TauhidJ/RegistrationChatBot" target="_blank" rel="noopener"><span class="lang html">HTML</span><h3>RegistrationChatBot</h3><em>View repo ↗</em></a>
+        <a class="repo reveal" href="https://github.com/TauhidJ/RegistrationService" target="_blank" rel="noopener"><span class="lang cs">C#</span><h3>RegistrationService</h3><em>View repo ↗</em></a>
+        <a class="repo reveal" href="https://github.com/TauhidJ/SignalRApi1" target="_blank" rel="noopener"><span class="lang cs">C#</span><h3>SignalRApi1</h3><em>View repo ↗</em></a>
+        <a class="repo reveal" href="https://github.com/TauhidJ/ApiFileUpload" target="_blank" rel="noopener"><span class="lang cs">C#</span><h3>ApiFileUpload</h3><em>View repo ↗</em></a>
+        <a class="repo reveal" href="https://github.com/TauhidJ/TauhidSampleCoreApi" target="_blank" rel="noopener"><span class="lang cs">C#</span><h3>TauhidSampleCoreApi</h3><em>View repo ↗</em></a>
+        </div>
+      <details class="priv reveal"><summary>Private repositories (13)</summary><div class="pgrid"><span>🔒 HRMSPortal <i>C#</i></span><span>🔒 MinhaCollection <i>CSS</i></span><span>🔒 wallet-service <i>C#</i></span><span>🔒 Identity <i>C#</i></span><span>🔒 C-Quiz <i>JavaScript</i></span><span>🔒 Portfolio2 <i>HTML</i></span><span>🔒 CronJobs <i>C#</i></span><span>🔒 IvetoryService <i>C#</i></span><span>🔒 EmployeeService <i>C#</i></span><span>🔒 WinRegistration <i>C#</i></span><span>🔒 LoginSignupMVC <i>C#</i></span><span>🔒 InternetSpeedTest <i>C#</i></span><span>🔒 Asp.NetNewSampleTest</span></div></details>
+      <p class="more"><a href="https://github.com/TauhidJ?tab=repositories" target="_blank" rel="noopener">All repositories on GitHub →</a></p>
+    </section>
+
+    <section id="stack">
+      <p class="eyebrow reveal">05 · Tools of the trade</p>
+      <h2>Technology <em>stack</em></h2>
+      <div class="stack">
+        <div class="reveal"><h3>Backend</h3><ul><li>C#</li><li>ASP.NET Core Web API</li><li>ASP.NET MVC / Razor Pages</li><li>Dapper</li><li>SignalR</li><li>Microservices</li></ul></div>
+        <div class="reveal"><h3>Frontend</h3><ul><li>Angular</li><li>Blazor</li><li>JavaScript</li><li>HTML / CSS</li></ul></div>
+        <div class="reveal"><h3>Data</h3><ul><li>SQL Server</li><li>Stored procedures</li><li>Query optimisation</li></ul></div>
+        <div class="reveal"><h3>Cloud & DevOps</h3><ul><li>Docker</li><li>Kubernetes</li><li>AWS S3 / Rekognition</li><li>Git & GitHub</li></ul></div>
+      </div>
+    </section>
+
+    <div class="marquee"><div class="track"><span>C#</span><span>ASP.NET Core</span><span>Angular</span><span>SQL Server</span><span>Dapper</span><span>SignalR</span><span>Docker</span><span>Kubernetes</span><span>Microservices</span><span>AWS</span><span>Blazor</span><span>.NET 8</span><span>C#</span><span>ASP.NET Core</span><span>Angular</span><span>SQL Server</span><span>Dapper</span><span>SignalR</span><span>Docker</span><span>Kubernetes</span><span>Microservices</span><span>AWS</span><span>Blazor</span><span>.NET 8</span></div></div>
+
+    <section id="contact" class="contact">
+     <div class="glass">
+      <p class="eyebrow reveal">06 · Contact</p>
+      <h2>Let's build something <em>great together</em></h2>
+      <p class="lead">I'm open to .NET and full stack roles. Drop me a message and I'll get back to you.</p>
+      <div class="actions">
+        <a class="btn primary" href="mailto:tauhidjafri21@gmail.com">tauhidjafri21@gmail.com</a>
+        <a class="btn" href="https://www.linkedin.com/in/tauhid-h-761618130" target="_blank" rel="noopener">LinkedIn</a>
+        <a class="btn" href="https://github.com/TauhidJ" target="_blank" rel="noopener">GitHub</a>
+      </div>
+     </div>
+    </section>
+  </main>
+
+  <a href="#home" class="top" aria-label="Back to top">↑</a>
+  <footer><p>© 2026 Tauhid Jafri · Building thoughtful software in Bhopal, India</p></footer>
+  <script src="script.js"></script>
+</body>
+</html>
